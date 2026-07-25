@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 # Hi 👋, I'm Faisal Alattar<br><br>## About Me<br><br>📱 Mobile App Developer specialized in Flutter & Dart.  <br>I enjoy building modern, clean, and user-friendly mobile applications.  <br>Passionate about creating great user experiences and turning ideas into functional apps.
 
 
